@@ -1,0 +1,11 @@
+{
+  "Dashboard": {
+    "Title": "平台数据总览",
+    "TotalGMV": "今日总流水 (GMV)",
+    "TotalOrders": "今日总订单",
+    "ActiveRiders": "在线骑手",
+    "OrderCompletionRate": "订单完成率",
+    "OrderTrend": "订单趋势 (近7天)",
+    "PeakHours": "高峰时段分析"
+  }
+}

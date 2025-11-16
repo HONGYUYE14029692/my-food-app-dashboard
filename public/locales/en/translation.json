@@ -1,0 +1,11 @@
+{
+  "Dashboard": {
+    "Title": "Platform Dashboard",
+    "TotalGMV": "Total GMV (Today)",
+    "TotalOrders": "Total Orders (Today)",
+    "ActiveRiders": "Online Riders",
+    "OrderCompletionRate": "Completion Rate",
+    "OrderTrend": "Order Trend (Last 7 Days)",
+    "PeakHours": "Peak Hours Analysis"
+  }
+}
